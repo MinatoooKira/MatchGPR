@@ -1,14 +1,18 @@
 {
+  "base_release": "v131-freeze-20261013",
+  "documentation_revision": 1,
   "files": {
     ".gitignore": "edea8d0185d26f945d5b28c79f2511bdba839cc680d21be67d4b275ede9af20c",
-    "README.md": "87d3fae2b1f06d96e2dd3d8120f2c43830e006abd440aed42168bd9cc6d2e908",
-    "RELEASE_NOTES.md": "6e081d9e5ab429ae7aada3fc9b42d1c6e948e0d3633e315c6a8b1f4e2691a38b",
+    "README.md": "6ac12973d0e9eb40c933c2605fdce79e8885fdf8b80aa2ed7dfd0d3d63caa591",
+    "RELEASE_NOTES.md": "c9c6de62afa7afe207e3d2791ef67f30bcf82caaf3e6f937ec0ce717719c221b",
     "evidence/confirmation_ranking.csv": "ba639ce2578e7d6ad06fa253a6b89043eb89bc102182b0fcde99180d63606068",
     "evidence/confirmation_results.csv": "057195fede6777f4d67fa75ca85a6ad45e0fd90c18256ad4c339ba126e778794",
     "evidence/confirmation_scatter.png": "7fcc6aa85eea7dd1e27197c1bc09fc9f20970c767cd778368170033144f5fc0e",
     "evidence/confirmation_summary.csv": "116e5b6b1d3522e53266507d8861a92b44bc216eaa75c4c62642a13b92ef74f9",
     "evidence/integration_verification.json": "029ac9fe28aeb18ddb871fb952f2e4fef846582b7eec1746676671a9e04f891d",
     "evidence/packaging_checks.json": "bb1c3cce28e0a23d17208833d36475a7103c702096e7d7d401bde113d6e3867f",
+    "evidence/portable_docs_checks.json": "da5422e73bf24faa24da970d03fbe5cd4f26accb0c114b15b57ca5411a38c8ee",
+    "examples/run_matchgpr.sh": "65a1828a289d45ed739a6cdc2739e57cabad9dfefafe552576e903d8a9e0f4bb",
     "matchevo/__init__.py": "4a0152d3053a03cbffda5cb3bec653503733e94281cd085cd97a259fe647c6d2",
     "matchevo/active_pair_features.py": "60639b64ca724897acbcc554593ea5690395f8faa2abd8a61f3a1915724815b6",
     "matchevo/evaluation.py": "76a036447ae39743e380920a75605c4cfbbae2acf189b87f0c670c5992b6cf36",
@@ -46,9 +50,10 @@
     "scripts/benchmark_pair_only_sequence_spectral_v39.py": "eede5498bc8afb2c2408c21c7a2c5108e45f1fdfac1ce33f5a46e023d54fdb57",
     "scripts/benchmark_pair_research_v3.py": "070e2c65866ad606136e194b6a2d7336191f6667e633125b066c40353e3fdcc0",
     "scripts/benchmark_pair_role_gram_v15.py": "89bfffd9543bf7777385eb4b7a59a2e1ca1cc8310ef2fc027a80c51e782f1889",
-    "tests/test_integration.py": "e86868a28b1e0c6ca8b9d7db15f44d9be3e022e5f830fd55f89d6ee180c4fcf9"
+    "tests/test_integration.py": "e86868a28b1e0c6ca8b9d7db15f44d9be3e022e5f830fd55f89d6ee180c4fcf9",
+    "tests/test_portable_worker.py": "511dc139739500b26f95b12a97852edcc2da5c6e10ee09069367a1b2b441d60a"
   },
-  "release": "v131-freeze-20261013",
+  "release": "v131-freeze-20261013-docs1",
   "schema": "matchgpr-source-manifest-v1",
   "version": "0.131.1"
 }

@@ -1,0 +1,33 @@
+{
+  "schema": "matchgpr-portable-documentation-checks-v1",
+  "date": "2026-10-13",
+  "base_tag": "v131-freeze-20261013",
+  "documentation_tag": "v131-freeze-20261013-docs1",
+  "implementation_version": "0.131.1",
+  "numerical_core_api_and_scientific_snapshots_changed": false,
+  "readme_topics": [
+    "Platform-neutral Python environment and user-selected source/run paths",
+    "Online installation and target-platform-matched offline wheelhouse",
+    "Own AF3 embedding exporter and WT reference/contact inputs",
+    "Scheduler-independent CPU worker",
+    "Optional user-configured Slurm template and PBS/LSF/Kubernetes adaptation",
+    "No-query fitting/calibration and fixed TEM-1 train192 boundaries"
+  ],
+  "verification": {
+    "original_api_integration_tests_passed": 8,
+    "worker_mock_tests_passed": 5,
+    "total_tests_passed": 13,
+    "failed_tests": 0,
+    "bash_syntax_check": true,
+    "worker_paths_with_spaces": true,
+    "worker_refuses_existing_outputs_before_compute": true,
+    "worker_stops_on_training_failure": true,
+    "worker_requires_explicit_environment_and_seed": true
+  },
+  "limitations": [
+    "Worker tests use a command-recording mock, not new AF3 inference or scientific fitting.",
+    "No target cluster was contacted, job submitted, dependency downloaded or live cluster portability claimed.",
+    "Platform/resource settings must be chosen and validated by the receiving cluster.",
+    "The original scientific performance evidence is unchanged and the two-split 0.70 target is unmet."
+  ]
+}
