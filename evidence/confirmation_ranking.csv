@@ -1,0 +1,2 @@
+held_out_position_mean_spearman,joint,kernel,mean_effective_dimension,random_mutation_mean_spearman,rank,reducer,scheme,train_size,two_split_mean_spearman,valid,worst_split_mean_spearman
+0.6027629007043727,False,single,98.35,0.6068255585605689,1,pca_std,pair_radial_plus_single_invariants_w4,192,0.6047942296324708,True,0.6027629007043727

@@ -1,0 +1,31 @@
+{
+  "purpose": "API packaging regression against already-read V131; no new scientific search",
+  "checks": [
+    {
+      "mode": "random_mutation",
+      "seed": 636320,
+      "train_size": 192,
+      "test_size": 64,
+      "selected_dimension": 1,
+      "max_abs_prediction_error": 2.5541013748409114e-11,
+      "max_abs_std_error": 1.1461276372415341e-11,
+      "inner_mean_spearman": 0.5100387234278931
+    },
+    {
+      "mode": "held_out_position",
+      "seed": 636320,
+      "train_size": 192,
+      "test_size": 64,
+      "selected_dimension": 1,
+      "max_abs_prediction_error": 8.43769498715119e-14,
+      "max_abs_std_error": 3.597122599785507e-14,
+      "inner_mean_spearman": 0.5916584827347827
+    }
+  ],
+  "outer_test_fitness_converted_or_scored": false,
+  "sealed_seeds_accessed": false,
+  "raw_features_uploaded": false,
+  "fit_models_uploaded": false,
+  "reference_hash": "d2488975b295e01e3b94c3545b8dec1e37f4ddafc4e38ea7a34fd0e87098e3fa",
+  "source_results_sha256": "057195fede6777f4d67fa75ca85a6ad45e0fd90c18256ad4c339ba126e778794"
+}

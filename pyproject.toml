@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matchgpr"
+version = "0.131.1"
+description = "Frozen MatchEvo V131 AF3 Pair+Single train192 GPR integration"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.4.3", "scipy==1.17.0"]
+
+[tool.setuptools]
+packages = ["matchgpr", "matchevo", "scripts"]
+
+[tool.setuptools.package-data]
+matchgpr = ["assets/*.json", "assets/*.npz", "assets/*.fasta"]

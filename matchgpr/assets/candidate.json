@@ -1,0 +1,25 @@
+{
+  "name": "pair_radial_plus_single_invariants_w4",
+  "blocks": [
+    "wt_contact",
+    "scatter_sequence",
+    "role_sequence_delta_wt",
+    "pair_crossgram_anchor_heat",
+    "relative_fourier_absdelta_k16_c16",
+    "relative_radial_invariants",
+    "single_invariants"
+  ],
+  "dimension_scales": [
+    20,
+    20,
+    20,
+    20,
+    8,
+    4,
+    4
+  ],
+  "reducer": "pca_std",
+  "kernel": "single",
+  "joint": false,
+  "target_transform": "rank_uniform"
+}

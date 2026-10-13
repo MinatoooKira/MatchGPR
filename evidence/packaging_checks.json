@@ -1,0 +1,29 @@
+{
+  "schema": "matchgpr-engineering-checks-v1",
+  "date": "2026-10-13",
+  "python": "3.12.11",
+  "numpy": "2.4.3",
+  "scipy": "1.17.0",
+  "setuptools": "80.9.0",
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 8,
+    "failed": 0,
+    "research_labels_used_in_unit_tests": false
+  },
+  "installation": {
+    "kind": "separate venv with system scientific dependencies, editable package",
+    "command": "python -m pip install --no-index --no-deps --no-build-isolation -e SOURCE_ROOT",
+    "succeeded": true,
+    "imports_from_outside_repository": true,
+    "historical_backend_imports": true,
+    "cli_help": true,
+    "dependency_downloads": false,
+    "global_environment_modified": false
+  },
+  "limitations": [
+    "An engineering check, not a new scientific confirmation.",
+    "Regression checks cover the first previously completed seed in both split modes, not all 40 historical fits.",
+    "No pretrained model is distributed; users fit on their own 192 aligned labels."
+  ]
+}
