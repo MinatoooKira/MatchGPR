@@ -1,10 +1,11 @@
 {
   "base_release": "v131-freeze-20261013",
-  "documentation_revision": 1,
+  "documentation_revision": 2,
   "files": {
     ".gitignore": "edea8d0185d26f945d5b28c79f2511bdba839cc680d21be67d4b275ede9af20c",
-    "README.md": "6ac12973d0e9eb40c933c2605fdce79e8885fdf8b80aa2ed7dfd0d3d63caa591",
-    "RELEASE_NOTES.md": "c9c6de62afa7afe207e3d2791ef67f30bcf82caaf3e6f937ec0ce717719c221b",
+    "README.md": "2be2c55b0e22d8d07acf042a46b0de9e54785b604a3e3aa79728610cde168bd8",
+    "README.zh-CN.md": "5cbc05749caf22fffe0602da3ea9d0de98b7e6dcbe27079ce1c4a2e5f17cf052",
+    "RELEASE_NOTES.md": "4f1ef4063b9af284292ed9a1d6bf36fbf96802a157977ed2b1be701e20a39e95",
     "evidence/confirmation_ranking.csv": "ba639ce2578e7d6ad06fa253a6b89043eb89bc102182b0fcde99180d63606068",
     "evidence/confirmation_results.csv": "057195fede6777f4d67fa75ca85a6ad45e0fd90c18256ad4c339ba126e778794",
     "evidence/confirmation_scatter.png": "7fcc6aa85eea7dd1e27197c1bc09fc9f20970c767cd778368170033144f5fc0e",
@@ -53,7 +54,7 @@
     "tests/test_integration.py": "e86868a28b1e0c6ca8b9d7db15f44d9be3e022e5f830fd55f89d6ee180c4fcf9",
     "tests/test_portable_worker.py": "511dc139739500b26f95b12a97852edcc2da5c6e10ee09069367a1b2b441d60a"
   },
-  "release": "v131-freeze-20261013-docs1",
+  "release": "v131-freeze-20261013-docs2",
   "schema": "matchgpr-source-manifest-v1",
   "version": "0.131.1"
 }
